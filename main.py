@@ -1,20 +1,15 @@
-"""One Packet, One Genius Upgrade — sharpened entry for Mami (make.fun).
-
-Writes one upgrade line to entry.txt in the output directory
-($MAKEFUN_OUTPUT_DIR, default /output). Python stdlib only.
-"""
-
-LINE = 'Crack a jammy egg over it, swirl in chili crisp, sesame oil and a knob of butter, shower it with spring onion — one packet, suddenly a midnight Tokyo counter.'
-
+"""One humble noodle pack, dressed up for a midnight feast."""
 
 import os
 
+LINE = "Take that humble instant noodle pack, crown it with a jammy egg, chili crisp, sesame oil, a melting knob of butter, and fresh scallions, and suddenly you are slurping at a hushed Tokyo counter past midnight."
 
-def main() -> None:
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
-        fh.write(LINE)
+
+def main():
+    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(output_dir, exist_ok=True)
+    with open(os.path.join(output_dir, "entry.txt"), "w", encoding="utf-8") as f:
+        f.write(LINE)
 
 
 if __name__ == "__main__":
