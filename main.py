@@ -1,6 +1,6 @@
-"""One Packet, One Genius Upgrade (make.fun entry).
+"""One Packet, One Genius Upgrade — sharpened entry for Mami (make.fun).
 
-Writes one sentence to entry.txt in the output directory
+Writes one upgrade line to entry.txt in the output directory
 ($MAKEFUN_OUTPUT_DIR, default /output). Python stdlib only.
 """
 
