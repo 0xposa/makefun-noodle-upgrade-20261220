@@ -2,7 +2,7 @@
 
 import os
 
-LINE = "Take that humble instant noodle pack, crown it with a jammy egg, chili crisp, sesame oil, a melting knob of butter, and fresh scallions, and suddenly you are slurping at a hushed Tokyo counter past midnight."
+LINE = "Toss the noodles in sambal bawang and sweet soy, crown them with a jammy egg, a double shower of crispy fried shallots and fresh sliced bawang, and shattered kerupuk on top — one packet, suddenly the midnight Jakarta warung everyone queues for."
 
 
 def main():
