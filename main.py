@@ -4,11 +4,7 @@ Writes one sentence to entry.txt in the output directory
 ($MAKEFUN_OUTPUT_DIR, default /output). Python stdlib only.
 """
 
-LINE = (
-    "Crack a jammy egg into the broth, swirl in chili crisp and a knob "
-    "of butter, and that packet suddenly tastes like a Tokyo counter at "
-    "midnight."
-)
+LINE = 'Crack a jammy egg over it, swirl in chili crisp, sesame oil and a knob of butter, shower it with spring onion — one packet, suddenly a midnight Tokyo counter.'
 
 
 import os
